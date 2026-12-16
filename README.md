@@ -56,6 +56,8 @@ python3 -m unittest -v
 | File               | Purpose                                    |
 | ------------------ | ------------------------------------------ |
 | `calculator.py`    | Core operations and expression evaluation  |
+| `exponential.py`   | Powers, roots, e^x, and logarithms         |
 | `cli.py`           | Interactive command-line interface         |
 | `gui.py`           | Tkinter GUI                                |
-| `test_calculator.py` | Unit tests                               |
+| `test_calculator.py` | Unit tests (unittest)                    |
+| `test_exponential.py` | Unit tests (pytest)                     |
