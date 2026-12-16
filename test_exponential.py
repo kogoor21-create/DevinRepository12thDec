@@ -111,11 +111,11 @@ def test_power_parametrized(base, exponent, expected):
     assert power(base, exponent) == pytest.approx(expected)
 
 
-def test_power_negative_base_fractional_exponent_returns_complex():
-    result = power(-8, 1 / 3)
-    assert isinstance(result, complex)
-    assert abs(result) == pytest.approx(2.0)
-    assert result**3 == pytest.approx(complex(-8))
+def test_power_negative_base_fractional_exponent():
+    with pytest.raises(ValueError):
+        power(-8, 1 / 3)
+    with pytest.raises(ValueError):
+        power(-2, 0.5)
 
 
 @pytest.mark.parametrize(

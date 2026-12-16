@@ -7,6 +7,10 @@ def power(base: float, exponent: float) -> float:
     """Return ``base`` raised to ``exponent``."""
     if base == 0 and exponent < 0:
         raise ValueError("0 cannot be raised to a negative exponent")
+    if base < 0 and not float(exponent).is_integer():
+        raise ValueError(
+            "negative base with non-integer exponent is undefined for real numbers"
+        )
     try:
         return base ** exponent
     except OverflowError as exc:
